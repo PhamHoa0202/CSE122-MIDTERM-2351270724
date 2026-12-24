@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Bean & Brew - Đặt món</title>
     <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -45,15 +45,17 @@
 
     <main>
         <!-- HERO -->
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <h1>Trải nghiệm hương vị cà phê đích thực</h1>
-                <p>Cà phê nguyên chất, đồ uống đặc sắc và không gian ấm cúng.</p>
-                <a href="#catalog" class="btn btn-coffee">
-                    Khám phá thực đơn →
-                </a>
-            </div>
-        </section>
+        <!-- HERO -->
+    <section class="hero" id="home"
+        style="background: linear-gradient(90deg, rgba(16, 10, 6, 0.85) 0%, rgba(16, 10, 6, 0.45) 45%, rgba(16, 10, 6, 0.08) 100%), url('assets/images/banner.jpg') center/cover no-repeat;">
+        <div class="hero-content">
+            <h1>Trải nghiệm hương vị cà phê đích thực</h1>
+            <p>Cà phê nguyên chất, đồ uống đặc sắc và không gian ấm cúng.</p>
+            <a href="#catalog" class="btn btn-coffee">
+                Khám phá thực đơn →
+            </a>
+        </div>
+    </section>
 
         <!-- CATALOG -->
         <section class="catalog-section" id="catalog">
@@ -63,9 +65,58 @@
                     <span></span>
                 </div>
 
-                <div class="row g-4" id="productList">
-                    <!-- JavaScript hiển thị 3 sản phẩm tại đây -->
+        <div class="row g-4" id="productList">
+        <!-- Sản phẩm 1: Cà phê sữa đá -->
+        <div class="col-md-4">
+            <div class="product-card h-100">
+                <div class="product-img-wrap">
+                    <img src="assets/images/item-01.jpg" alt="Cà phê sữa đá">
                 </div>
+                <div class="product-body">
+                    <h3 class="product-title">Cà phê sữa đá</h3>
+                    <p class="product-desc">Đậm đà, thơm ngon, đúng vị Việt.</p>
+                    <div class="product-price">35.000 đ</div>
+                    <button type="button" class="btn btn-coffee w-100 add-to-cart" data-id="1">
+                        + Thêm vào giỏ
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sản phẩm 2: Matcha Latte -->
+        <div class="col-md-4">
+            <div class="product-card h-100">
+                <div class="product-img-wrap">
+                    <img src="assets/images/item-02.jpg" alt="Matcha Latte">
+                </div>
+                <div class="product-body">
+                    <h3 class="product-title">Matcha Latte</h3>
+                    <p class="product-desc">Vị trà xanh thanh mát, béo nhẹ.</p>
+                    <div class="product-price">55.000 đ</div>
+                    <button type="button" class="btn btn-coffee w-100 add-to-cart" data-id="2">
+                        + Thêm vào giỏ
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sản phẩm 3: Bánh Tiramisu -->
+        <div class="col-md-4">
+            <div class="product-card h-100">
+                <div class="product-img-wrap">
+                    <img src="assets/images/item-03.jpg" alt="Bánh Tiramisu">
+                </div>
+                <div class="product-body">
+                    <h3 class="product-title">Bánh Tiramisu</h3>
+                    <p class="product-desc">Mềm mịn, hương vị Ý đặc trưng.</p>
+                    <div class="product-price">65.000 đ</div>
+                    <button type="button" class="btn btn-coffee w-100 add-to-cart" data-id="3">
+                        + Thêm vào giỏ
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
             </div>
         </section>
 

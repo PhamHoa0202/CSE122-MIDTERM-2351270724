@@ -1,0 +1,56 @@
+body {
+    background: #ffffff;
+    color: #2d1b12;
+}
+
+.hero {
+    min-height: 430px;
+    background:
+        linear-gradient(90deg, rgba(16, 10, 6, 0.88) 0%, rgba(16, 10, 6, 0.45) 50%, rgba(16, 10, 6, 0.1) 100%),
+        url("../assets/images/banner.jpg") center/cover no-repeat;
+}
+
+.section-label,
+.price {
+    color: #933c07;
+    font-weight: 700;
+}
+
+.btn-coffee,
+.cart-pill {
+    background: #933c07;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-coffee:hover {
+    background: #773005;
+    color: #ffffff;
+}
+
+.cart-pill {
+    min-width: 1.7rem;
+}
+
+.product-card {
+    height: 100%;
+    transition: transform .15s;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+}
+
+.product-art {
+    height: 200px;
+    object-fit: contain;
+    background: #ffffff;
+}
+
+.order-section {
+    background: #fff6ea;
+}
+
+.site-footer {
+    background: #421f0c;
+}
